@@ -1,0 +1,13 @@
+# COLMAP databases
+database.db
+*.db
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+
+# Temporary files
+*.log
+*.tmp
+3d reconstruction/3d vision/database.db
