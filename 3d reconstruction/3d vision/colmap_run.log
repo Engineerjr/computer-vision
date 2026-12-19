@@ -1,0 +1,2 @@
+COLMAP run started at: 2026-12-18 22:45:22.434136
+Running command: colmap feature_extractor --image_path /home/jr/Documents/engineering/computer-vision/3d reconstruction/3d vision/source --database_path /home/jr/Documents/engineering/computer-vision/3d reconstruction/3d vision/distorted/database.db --ImageReader.single_camera 1 --ImageReader.camera_model PINHOLE
